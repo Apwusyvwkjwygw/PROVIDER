@@ -1,4 +1,4 @@
-[Screenshot](foto.png)]
+![Screenshot](foto.png)
 # Termux instalasi 📲 
 ```
 pkg update && pkg upgrade
